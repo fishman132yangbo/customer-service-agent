@@ -1,0 +1,19 @@
+{
+  "name": "customer-service-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "cli": "node src/cli.js",
+    "dev": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.1.44",
+    "@langchain/openai": "^1.4.5",
+    "zod": "^4.4.3"
+  }
+}
